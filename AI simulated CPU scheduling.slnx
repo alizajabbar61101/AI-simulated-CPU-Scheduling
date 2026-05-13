@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AI simulated CPU scheduling.vcxproj" Id="be607fcb-ba74-45b7-aa93-12ef958bcf88" />
+</Solution>
